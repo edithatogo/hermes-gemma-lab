@@ -24,3 +24,8 @@ Each track index should surface its spec, plan, and the conductor-root requireme
 
 ## [x] Track: Gemma 4 No-Thinking Dataset Guard
 *Link: [./tracks/gemma4-no-thinking-dataset-guard_20260613/](./tracks/gemma4-no-thinking-dataset-guard_20260613/)*
+
+---
+
+## [~] Track: Shared helper consumer and CLI parity qualification
+*Link: [./tracks/shared-pipeline_20261129/](./tracks/shared-pipeline_20261129/)*

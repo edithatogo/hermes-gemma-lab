@@ -1,0 +1,3 @@
+# Review candidate only. This does not promote any accepted hub gitlink.
+# Archive source avoids implicit Git submodule initialization during installation.
+hermes-training-pipeline @ https://github.com/edithatogo/hermes-training/archive/908316bcd467ecec59ae35a1cc974cdf1b50a7fb.zip
