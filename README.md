@@ -1,5 +1,25 @@
 # Hermes Gemma Lab
 
+## Shared helper candidate
+
+This branch retains the existing scripts/*.py commands using the hub-owned
+[shared source package](https://github.com/edithatogo/hermes-training/tree/908316bcd467ecec59ae35a1cc974cdf1b50a7fb/hermes_pipeline).
+Before direct Python commands in this candidate, explicitly install the reviewed
+source dependency into the chosen environment:
+
+```sh
+python -m pip install -r requirements-pipeline.txt
+```
+
+No command installs or fetches a missing package implicitly. The archive is
+pinned to a candidate commit, not an accepted lab/hub promotion. Existing native
+MLX dependencies and data rights remain unchanged. Nested shell launchers use
+the qualified hub's source; a standalone checkout can set HERMES_HUB_ROOT to
+that hub. Existing cwd-relative paths and the downloader's lab-root destination
+are preserved. See the [Conductor track](conductor/tracks/shared-pipeline_20261129/index.md)
+for qualification, CLI parity and rollback gates.
+
+
 Training and packaging workspace for Gemma-family and Qwen3 4B first-pass Hermes-style fine-tunes.
 
 Status: scaffolded
